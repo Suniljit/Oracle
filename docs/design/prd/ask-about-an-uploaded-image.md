@@ -1,0 +1,7 @@
+# Ask about an uploaded image
+
+**Feature:** Document ingestion — images (vision/OCR)
+
+**Given** the user has uploaded an image or screenshot
+**When** they ask the assistant to describe it or answer a question about it
+**Then** the assistant responds using the image's visual content (including any text within it, via OCR/vision)
